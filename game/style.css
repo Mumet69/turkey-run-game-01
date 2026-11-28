@@ -1,0 +1,23 @@
+/* Turkey Run — page chrome around the canvas. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #2b1d0e; }
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: #f7e8c8;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+main { text-align: center; padding: 12px; }
+canvas {
+  display: block;
+  width: min(1280px, 96vw);
+  height: auto;
+  border: 4px solid #6e4520;
+  border-radius: 10px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.55);
+  background: #ffd98a;
+  cursor: pointer;
+}
+.hint { margin: 10px 0 0; font-size: 15px; opacity: 0.85; }
